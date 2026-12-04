@@ -26,7 +26,7 @@ Material:
     serializedVersion: 3
     m_TexEnvs:
     - _BackTex:
-        m_Texture: {fileID: 2800000, guid: a76f89242873a8e4c920346ea1ecd604, type: 3}
+        m_Texture: {fileID: 2800000, guid: 0a1299b09432c154e85e7d00b22d8d4e, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _BaseMap:
@@ -50,7 +50,7 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _DownTex:
-        m_Texture: {fileID: 2800000, guid: 8e24c965a1cd970468d4a66a6e51d719, type: 3}
+        m_Texture: {fileID: 2800000, guid: 787aa1a31db16cf40bcc04fe60a9714a, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _EmissionMap:
@@ -58,11 +58,11 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _FrontTex:
-        m_Texture: {fileID: 2800000, guid: a76f89242873a8e4c920346ea1ecd604, type: 3}
+        m_Texture: {fileID: 2800000, guid: 0a1299b09432c154e85e7d00b22d8d4e, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _LeftTex:
-        m_Texture: {fileID: 2800000, guid: a76f89242873a8e4c920346ea1ecd604, type: 3}
+        m_Texture: {fileID: 2800000, guid: 0a1299b09432c154e85e7d00b22d8d4e, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _MainTex:
@@ -82,7 +82,7 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _RightTex:
-        m_Texture: {fileID: 2800000, guid: a76f89242873a8e4c920346ea1ecd604, type: 3}
+        m_Texture: {fileID: 2800000, guid: 0a1299b09432c154e85e7d00b22d8d4e, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _SpecGlossMap:
@@ -94,7 +94,7 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _UpTex:
-        m_Texture: {fileID: 2800000, guid: 8e24c965a1cd970468d4a66a6e51d719, type: 3}
+        m_Texture: {fileID: 2800000, guid: 4042f5ee74070e146841ac1be93d7855, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - unity_Lightmaps:
@@ -126,7 +126,7 @@ Material:
     - _DstBlend: 0
     - _DstBlendAlpha: 0
     - _EnvironmentReflections: 1
-    - _Exposure: 1.98
+    - _Exposure: 0.68
     - _GlossMapScale: 0
     - _Glossiness: 0
     - _GlossyReflections: 0
@@ -158,7 +158,7 @@ Material:
     - _GroundColor: {r: 0.36899996, g: 0.34899998, b: 0.34099993, a: 1}
     - _SkyTint: {r: 0.5, g: 0.5, b: 0.5, a: 1}
     - _SpecColor: {r: 0.19999996, g: 0.19999996, b: 0.19999996, a: 1}
-    - _Tint: {r: 0.8413681, g: 0.9716981, b: 0, a: 0.5}
+    - _Tint: {r: 0.24249938, g: 0.111739054, b: 0.2924528, a: 0.5}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
 --- !u!114 &6254896922642763715

@@ -23,7 +23,7 @@ Material:
   m_Name: Stripes
   m_Shader: {fileID: -6465566751694194690, guid: 8fe8c2ee1a596134abb0cc5cfe9f20c4,
     type: 3}
-  m_Parent: {fileID: 0}
+  m_Parent: {fileID: 2100000, guid: e9140ba0cc8cec84385aeefa079a6dc4, type: 2}
   m_ModifiedSerializedProperties: 0
   m_ValidKeywords: []
   m_InvalidKeywords: []
@@ -42,39 +42,15 @@ Material:
         m_Texture: {fileID: 2800000, guid: 023e2b755289a574082077563ac5dd6b, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
-    - _HighlightText:
-        m_Texture: {fileID: 0}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
     - _shadow:
         m_Texture: {fileID: 2800000, guid: 023e2b755289a574082077563ac5dd6b, type: 3}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    - unity_Lightmaps:
-        m_Texture: {fileID: 0}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    - unity_LightmapsInd:
-        m_Texture: {fileID: 0}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    - unity_ShadowMasks:
-        m_Texture: {fileID: 0}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     m_Ints: []
     m_Floats:
     - _Blend: 26.7
-    - _Outline_Thickness: 1.52
-    - _QueueControl: 0
-    - _QueueOffset: 0
     - _Tile: 0.01
-    - _UVTile: 0.39
     m_Colors:
-    - _Color: {r: 1, g: 0.51692367, b: 0, a: 0}
     - _HighlightTint: {r: 1, g: 0, b: 0.67214394, a: 1}
-    - _OutlineColor: {r: 0, g: 0, b: 0, a: 0}
-    - _ShadowTint: {r: 1, g: 0.3176471, b: 0.5599716, a: 1}
-    - _Tile: {r: 0.5, g: 0.5, b: 0, a: 0}
   m_BuildTextureStacks: []
   m_AllowLocking: 1

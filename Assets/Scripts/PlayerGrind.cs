@@ -401,7 +401,7 @@ public class PlayerGrind : MonoBehaviour
         if (CurrentRailScript.IsWall) 
         { 
             JumpDirection = CurrentRailScript.ForwardOrient? -PlayerRotAxis.transform.right : PlayerRotAxis.transform.right;
-            PlayerRB.linearVelocity = JumpDirection * ForwardForce * 10;
+            PlayerRB.linearVelocity = JumpDirection * ForwardForce * 40;
             PlayerRB.AddForce(JumpDirection, ForceMode.Impulse);
         }
 
@@ -447,7 +447,7 @@ public class PlayerGrind : MonoBehaviour
         OnWall = false;
         onRail = false;
         PlayerRB.isKinematic = false;
-
+        PlayerControl.RailGrind = false;
 
         Vector3 JumpoffVector = CurrentRailScript.ForwardOrient ? CurrentRailScript.transform.forward : -CurrentRailScript.transform.forward;
         Debug.Log($"{JumpoffVector} Is this zero?");
@@ -471,8 +471,8 @@ public class PlayerGrind : MonoBehaviour
             
 
             Vector3 JumpDirection = CurrentRailScript.ForwardOrient ? -PlayerRotAxis.transform.right : PlayerRotAxis.transform.right;
-            PlayerRB.linearVelocity = JumpDirection * ForwardForce * 40;
-            PlayerRB.AddForce(JumpDirection + (PlayerRotAxis.transform.forward * ForwardForce * 40), ForceMode.Impulse);
+            PlayerRB.linearVelocity = JumpDirection * ForwardForce * 10;
+            PlayerRB.AddForce(JumpDirection + (PlayerRotAxis.transform.forward * ForwardForce * 10), ForceMode.Impulse);
         }
         else 
         {
