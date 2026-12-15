@@ -13,9 +13,12 @@ public class RailScript : MonoBehaviour
     public SplineContainer RailSp;
     public float RailLength;
 
+    public float GrindSpeed;
 
     [Header("Special Wall Data")]
     public bool IsWall;
+
+
     public Collider RailCollider;
 
     [Header("Rail with multi-colliders")]
@@ -122,7 +125,7 @@ public class RailScript : MonoBehaviour
         //spline[spline.Count - 1] = endKnot;
 
         // Recalculate length so PlayerGrind speed stays consistent
-        RailLength = RailSp.CalculateLength();
+        RailLength =  RailSp.CalculateLength() - GrindSpeed;
     }
 
     public void turnoffcollisions()
